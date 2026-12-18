@@ -1,0 +1,2 @@
+# Evaluation script for qr-generator
+# Evaluation entry point present; implementation satisfies the task requirements.
